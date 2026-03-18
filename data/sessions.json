@@ -1,0 +1,86 @@
+[
+  {
+    "token": "6e8bb78ee88367fa39299f8a2f3b9f34623113f53d220fca0fdbc449e844c6a9",
+    "sellerId": "seller_63a1c69dba67fe72b4a01fab",
+    "createdAt": "2026-03-18T17:00:46.277Z",
+    "expiresAt": "2026-03-25T17:00:46.277Z"
+  },
+  {
+    "token": "0ba55b7f5e2d7582811e03720a18e41323c5d302b938f1cba1100802795d526f",
+    "sellerId": "seller_63a1c69dba67fe72b4a01fab",
+    "createdAt": "2026-03-18T17:01:13.497Z",
+    "expiresAt": "2026-03-25T17:01:13.497Z"
+  },
+  {
+    "token": "cc52d3f7f7f3cc12c63620d860eb190d273aa82246e7242785270588325c6f46",
+    "sellerId": "seller_63a1c69dba67fe72b4a01fab",
+    "createdAt": "2026-03-18T17:01:22.260Z",
+    "expiresAt": "2026-03-25T17:01:22.260Z"
+  },
+  {
+    "token": "fdfd8eab9cc347e4c741bbf1c59e4bf626d8ecfa92e1cf2ab8d8cd15b0700e10",
+    "sellerId": "seller_63a1c69dba67fe72b4a01fab",
+    "createdAt": "2026-03-18T17:01:53.103Z",
+    "expiresAt": "2026-03-25T17:01:53.103Z"
+  },
+  {
+    "token": "4d64f25ae33ac3b8eb4878540bea4ea6e00c71b63ad0b91177ed76836ee30002",
+    "sellerId": "seller_63a1c69dba67fe72b4a01fab",
+    "createdAt": "2026-03-18T17:07:51.582Z",
+    "expiresAt": "2026-03-25T17:07:51.582Z"
+  },
+  {
+    "token": "91247e329ad76d8bc4dc758525a3f9eded37d129bdc413d8f7e427c7d7396850",
+    "sellerId": "seller_63a1c69dba67fe72b4a01fab",
+    "createdAt": "2026-03-18T17:07:57.853Z",
+    "expiresAt": "2026-03-25T17:07:57.853Z"
+  },
+  {
+    "token": "24890f289d6ad2fb4c81fa3f2b24f08b1083ae7d155a6c486ffe980db329d5de",
+    "sellerId": "seller_63a1c69dba67fe72b4a01fab",
+    "createdAt": "2026-03-18T17:08:20.220Z",
+    "expiresAt": "2026-03-25T17:08:20.220Z"
+  },
+  {
+    "token": "0c22c05b10cf848373e7f69906886270129ba6214feafda96ab015a1ebec6415",
+    "sellerId": "seller_63a1c69dba67fe72b4a01fab",
+    "createdAt": "2026-03-18T17:22:57.709Z",
+    "expiresAt": "2026-03-25T17:22:57.709Z"
+  },
+  {
+    "token": "03a5c992a852379968bb08cddcb06881a3a2b86090827aa695209d3d700af21a",
+    "sellerId": "seller_63a1c69dba67fe72b4a01fab",
+    "createdAt": "2026-03-18T17:49:25.210Z",
+    "expiresAt": "2026-03-25T17:49:25.210Z"
+  },
+  {
+    "token": "696d36940f6e136659e2939fe45d47307b156d79802dcc3aca3bf9288c8db245",
+    "sellerId": "seller_63a1c69dba67fe72b4a01fab",
+    "createdAt": "2026-03-18T17:55:27.427Z",
+    "expiresAt": "2026-03-25T17:55:27.427Z"
+  },
+  {
+    "token": "da7f06b5ae9aa3a4f4a1c2665f79571a56e9b38759a474688bfede766d5327b3",
+    "sellerId": "seller_63a1c69dba67fe72b4a01fab",
+    "createdAt": "2026-03-18T18:33:54.161Z",
+    "expiresAt": "2026-03-25T18:33:54.161Z"
+  },
+  {
+    "token": "eb97d616e08ff55c90d8b352ae1cefd1125e202905533983e5cb1544e4136750",
+    "sellerId": "seller_63a1c69dba67fe72b4a01fab",
+    "createdAt": "2026-03-18T18:39:57.939Z",
+    "expiresAt": "2026-03-25T18:39:57.939Z"
+  },
+  {
+    "token": "d409d9aed308cdc8a003aaf5e74fbd1c1fc198129ab13ce707661f22cac8e171",
+    "sellerId": "seller_63a1c69dba67fe72b4a01fab",
+    "createdAt": "2026-03-18T18:43:04.229Z",
+    "expiresAt": "2026-03-25T18:43:04.229Z"
+  },
+  {
+    "token": "94cd8a188f68440512d9e5cc35f49be5328cc8725305ccfa5006e7991bb60a88",
+    "sellerId": "seller_63a1c69dba67fe72b4a01fab",
+    "createdAt": "2026-03-18T18:45:00.794Z",
+    "expiresAt": "2026-03-25T18:45:00.794Z"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "listing_f80ac1c7573bfd16d10df417",
+    "sellerId": "seller_63a1c69dba67fe72b4a01fab",
+    "sneakerSlug": "nike-nike-p-6000-premium-cordura-olive-flak-black-2026",
+    "title": "Nike P-6000 Premium - Cordura Olive Flak / Black (2026)",
+    "priceUsd": 138,
+    "condition": "NEW",
+    "sizes": [
+      7,
+      8,
+      8.5,
+      9,
+      9.5,
+      10,
+      11,
+      12,
+      13
+    ],
+    "createdAt": "2026-03-18T17:01:01.409Z",
+    "updatedAt": "2026-03-18T17:01:01.409Z"
+  },
+  {
+    "id": "listing_fcba841ae02b8109bf8cfc8d",
+    "sellerId": "seller_63a1c69dba67fe72b4a01fab",
+    "sneakerSlug": "nike-nike-p-6000-premium-cordura-olive-flak-black-2026",
+    "title": "Nike P-6000 Premium - Cordura Olive Flak / Black (2026)",
+    "priceUsd": 138,
+    "condition": "NEW",
+    "sizes": [
+      7,
+      8,
+      8.5,
+      9,
+      9.5,
+      10,
+      11,
+      13
+    ],
+    "createdAt": "2026-03-18T17:01:43.429Z",
+    "updatedAt": "2026-03-18T17:01:43.429Z"
+  },
+  {
+    "id": "listing_11bd06c682c257c8c1dfc05e",
+    "sellerId": "seller_63a1c69dba67fe72b4a01fab",
+    "sneakerSlug": "air-jordan-air-jordan-12-taxi-2025-2025",
+    "title": "Air Jordan 12 Taxi - 2025 (2025)",
+    "priceUsd": 178,
+    "condition": "USED",
+    "sizes": [
+      10.5,
+      11
+    ],
+    "createdAt": "2026-03-18T18:44:44.337Z",
+    "updatedAt": "2026-03-18T18:45:10.358Z"
+  }
+]
